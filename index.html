@@ -221,7 +221,7 @@ section.band.alt { background: var(--night); }
 .case .hl { margin-bottom: 20px; }
 .case dt { font-size: 13px; font-weight: 700; letter-spacing: 2.4px; text-transform: uppercase; color: var(--gold-200); margin-bottom: 4px; }
 .case dd { color: var(--stone); margin-bottom: 18px; }
-.case dd.out { color: var(--gold-100); margin-bottom: 0; }
+.case dd.out { color: var(--gold-100); margin-bottom: 0; } @supports (grid-template-rows: subgrid) { .cases-row .case { display: grid; grid-row: span 9; grid-template-rows: subgrid; row-gap: 0; } .cases-row .case dl { display: contents; } }
 .note { margin-top: 18px; }
 
 /* mandates */
