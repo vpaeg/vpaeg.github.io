@@ -282,7 +282,7 @@ td.f { color: var(--gold-100); white-space: nowrap; }
 .contact h2 { font: 700 clamp(32px, 4.4vw, 43px)/1.15 var(--font-serif); max-width: 20ch; text-wrap: balance; }
 .contact .p { color: var(--stone); font-size: 19px; max-width: 54ch; margin-top: 18px; }
 .contact-card { margin-top: 40px; background: var(--surface); border-radius: var(--radius-md); box-shadow: inset 0 0 0 var(--stroke-hairline) var(--hairline); padding: 22px 28px; display: grid; gap: 10px; min-width: min(100%, 420px); text-align: left; }
-.contact-card .pending { color: var(--gold-200); font-size: 15px; } .inquiry { margin-top: 40px; width: min(100%, 620px); } .inquiry form { background: var(--surface); border-radius: var(--radius-md); box-shadow: inset 0 0 0 var(--stroke-hairline) var(--hairline); padding: 28px; display: grid; gap: 16px; text-align: left; } .inquiry .f-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; } @media (max-width: 600px) { .inquiry .f-row { grid-template-columns: 1fr; } } .inquiry label { display: grid; gap: 6px; font-size: 14px; font-weight: 700; color: var(--stone); } .inquiry input, .inquiry select, .inquiry textarea { font: 16px/1.4 var(--font-sans); color: var(--ivory); background: var(--ground); border: 1px solid var(--hairline); border-radius: var(--radius-sm); padding: 12px 14px; width: 100%; box-sizing: border-box; } .inquiry select option { background: var(--surface); color: var(--ivory); } .inquiry textarea { resize: vertical; min-height: 120px; } .inquiry input:focus, .inquiry select:focus, .inquiry textarea:focus { outline: 2px solid var(--gold-200); outline-offset: 1px; } .inquiry button { justify-self: start; border: 0; cursor: pointer; } .inquiry button[disabled] { opacity: .6; cursor: default; } .inquiry .hp { position: absolute; left: -9999px; } .inquiry .f-note { color: var(--stone); font-size: 15px; } .inquiry .f-note.ok { color: var(--gold-100); } .inquiry .f-note.err { color: #E8A49A; } /* leadership layout */ .lead-grid { grid-template-columns: 1fr; gap: 32px; } .profile { display: grid; grid-template-columns: 260px minmax(0, 1fr); column-gap: 56px; align-items: start; padding: 44px; } .profile img { grid-column: 1; grid-row: 1 / span 9; width: 260px; height: 260px; margin: 9px; background: radial-gradient(closest-side, rgba(201,188,149,.14), transparent); } .profile > :not(img) { grid-column: 2; } .profile h3 { font: 700 clamp(28px, 3.2vw, 42px)/1.15 var(--font-serif); } .profile .role { font-size: 19px; margin: 8px 0 22px; } .profile p.bio { font-size: 17px; line-height: 1.6; max-width: 70ch; } .profile .bio + .bio { margin-top: 14px; } .lead-link { justify-self: start; margin-top: 22px; color: var(--gold-100); font-weight: 700; text-decoration: none; } .lead-link:hover { text-decoration: underline; } .lead-side { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); column-gap: 48px; } .lead-side .row { grid-row: 1 / span 2; } .lead-side .net { margin-top: 0; align-self: end; } .lead-side .tagline { margin-top: 16px; align-self: start; } @media (max-width: 760px) { .profile { grid-template-columns: 1fr; padding: 28px 24px; } .profile img { grid-row: auto; width: 200px; height: 200px; margin: 10px auto 28px; } .profile > :not(img) { grid-column: 1; } .lead-side { grid-template-columns: 1fr; row-gap: 24px; } .lead-side .row { grid-row: auto; } }
+.contact-card .pending { color: var(--gold-200); font-size: 15px; } .inquiry { margin-top: 40px; width: min(100%, 620px); } .inquiry form { background: var(--surface); border-radius: var(--radius-md); box-shadow: inset 0 0 0 var(--stroke-hairline) var(--hairline); padding: 28px; display: grid; gap: 16px; text-align: left; } .inquiry .f-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; } @media (max-width: 600px) { .inquiry .f-row { grid-template-columns: 1fr; } } .inquiry label { display: grid; gap: 6px; font-size: 14px; font-weight: 700; color: var(--stone); } .inquiry input, .inquiry select, .inquiry textarea { font: 16px/1.4 var(--font-sans); color: var(--ivory); background: var(--ground); border: 1px solid var(--hairline); border-radius: var(--radius-sm); padding: 12px 14px; width: 100%; box-sizing: border-box; } .inquiry select option { background: var(--surface); color: var(--ivory); } .inquiry textarea { resize: vertical; min-height: 120px; } .inquiry input:focus, .inquiry select:focus, .inquiry textarea:focus { outline: 2px solid var(--gold-200); outline-offset: 1px; } .inquiry button { justify-self: start; border: 0; cursor: pointer; } .inquiry button[disabled] { opacity: .6; cursor: default; } .inquiry .hp { position: absolute; left: -9999px; } .inquiry .f-note { color: var(--stone); font-size: 15px; } .inquiry .f-note.ok { color: var(--gold-100); } .inquiry .f-note.err { color: #E8A49A; } /* leadership layout */ .lead-grid { grid-template-columns: 1fr; gap: 32px; } .profile { display: grid; grid-template-columns: 260px minmax(0, 1fr); column-gap: 56px; align-items: start; padding: 44px; } .profile img { grid-column: 1; grid-row: 1 / span 9; width: 260px; height: 260px; margin: 9px; background: radial-gradient(closest-side, rgba(201,188,149,.14), transparent); } .profile > :not(img) { grid-column: 2; } .profile h3 { font: 700 clamp(28px, 3.2vw, 42px)/1.15 var(--font-serif); } .profile .role { font-size: 19px; margin: 8px 0 22px; } .profile p.bio { font-size: 17px; line-height: 1.6; max-width: 70ch; } .profile .bio + .bio { margin-top: 14px; } .lead-link { justify-self: start; margin-top: 22px; color: var(--gold-100); font-weight: 700; text-decoration: none; } .lead-link:hover { text-decoration: underline; } .lead-side { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); column-gap: 48px; } .lead-side .row { grid-row: 1 / span 2; } .lead-side .net { margin-top: 0; align-self: end; } .lead-side .tagline { margin-top: 16px; align-self: start; } @media (max-width: 760px) { .profile { grid-template-columns: 1fr; padding: 28px 24px; } .profile img { grid-row: auto; width: 200px; height: 200px; margin: 10px auto 28px; } .profile > :not(img) { grid-column: 1; } .lead-side { grid-template-columns: 1fr; row-gap: 24px; } .lead-side .row { grid-row: auto; } } /* restructure: order, expandable services */ main { display: flex; flex-direction: column; } main > section { order: 2; } main > .hero, main > #about, main > #record, main > #capital { order: 1; } #capital { background: var(--night); padding-bottom: 8px; } #services { padding-top: 56px; } section.band.alt#approach { background: none; } .js .sd:not(.open) { display: none; } .sd-toggle { display: inline-block; margin-top: 16px; background: none; border: 0; padding: 0; color: var(--gold-100); font: 700 13px/1 var(--font-sans); letter-spacing: 2px; text-transform: uppercase; cursor: pointer; } .sd-toggle::after { content: " ↑"; } .sd-out { margin-top: 22px; color: var(--stone); } .sd-out b { color: var(--ivory); } .deliv { margin-top: 36px; color: var(--stone); } .deliv span { color: var(--gold-200); font-weight: 700; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; margin-right: 14px; } .flag-stats { display: flex; flex-wrap: wrap; gap: 16px 32px; margin-top: 18px; } .flag-stats div { border-left: 1px solid var(--gold-400); padding-left: 14px; } .flag-stats b { display: block; font: 700 26px/1.1 var(--font-serif); color: var(--ivory); } .flag-stats span { color: var(--stone); font-size: 14px; }
 
 /* footer */
 footer { background: var(--night); border-top: var(--stroke-hairline) solid var(--hairline); padding-block: 48px 40px; }
@@ -381,7 +381,7 @@ footer .base { display: flex; flex-wrap: wrap; justify-content: space-between; g
           <div class="sd-main">
             <p class="sd-k">Who it is for</p><p class="sd-who">Companies that can no longer service their debt on its current terms, have breached covenants or have more lenders than they can manage one by one, including distressed businesses that need a turnaround.</p>
             <p class="sd-k">What VPA does</p><ul class="bullets"><li>Engineers a sustainable capital structure, aligning debt maturities and repayments with the company’s cash flows</li><li>Maps every lender, facility and security position</li><li>Secures a standstill where needed and presents one proposal to all lenders</li><li>Negotiates the terms of a rescheduling, a settlement or a combination of the two, and leads the process with legal counsel through to signing and satisfaction of all conditions precedent</li></ul>
-            <p class="sd-k">Typical solutions</p><ul class="chips"><li>Standstills</li><li>Debt rescheduling</li><li>Covenant resets</li><li>Debt-to-asset swaps</li><li>Debt-to-equity swaps</li><li>Discounted settlements</li></ul>
+            <p class="sd-k">Typical solutions</p><ul class="chips"><li>Standstills</li><li>Debt rescheduling</li><li>Covenant resets</li><li>Debt-to-asset swaps</li><li>Debt-to-equity swaps</li><li>Discounted settlements</li></ul><p class="sd-out"><b>Possible outcomes:</b> rescheduling, repricing or a full negotiated settlement.</p>
           </div>
           <aside class="sd-side">
             <p class="sd-k">How a mandate runs</p><ol class="sd-steps"><li><span>01</span>Diagnose cash flows and debt capacity</li><li><span>02</span>Map every lender, facility and security</li><li><span>03</span>Secure a standstill and put one proposal to all lenders</li><li><span>04</span>Negotiate, sign and satisfy the CPs</li></ol>
@@ -396,7 +396,7 @@ footer .base { display: flex; flex-wrap: wrap; justify-content: space-between; g
         </div>
         <div class="sd-body">
           <div class="sd-main">
-            <p class="sd-k">Who it is for</p><p class="sd-who">Companies investing in renewable energy, energy efficiency, water, waste reduction or cleaner production, and companies seeking long-tenor funding from development finance institutions.</p>
+            <p class="sd-k">Who it is for</p><p class="sd-who">Companies in almost any sector, from fertilizers and manufacturing to real estate and non-bank financial institutions, seeking long-tenor funding from development finance institutions. VPA frames the investment around the environmental and social outcomes DFIs look for, so it qualifies for green or sustainability-linked finance.</p>
             <p class="sd-k">What VPA does</p><ul class="bullets"><li>Identifies the development finance institutions and green credit lines that fit the project</li><li>Prepares the financial model and information memorandum to lender standards</li><li>Works hand in hand with its technical ESG partner, which delivers the complete ESG due diligence and reporting that DFIs require, from initial assessment to ongoing monitoring, so financing and ESG run as one workstream rather than two</li><li>Negotiates term sheets and conditions through to signing and drawdown</li></ul>
             <p class="sd-k">Typical instruments</p><ul class="chips"><li>Green loans</li><li>Sustainability-linked loans</li><li>Direct DFI loans</li><li>DFI credit lines via local banks</li><li>Blended finance</li></ul>
           </div>
@@ -465,24 +465,24 @@ footer .base { display: flex; flex-wrap: wrap; justify-content: space-between; g
         <li><div class="shape">03&nbsp; Engage</div><p>The right banks, investors and counterparties.</p></li>
         <li><div class="shape">04&nbsp; Execute</div><p>Negotiations and documentation with legal counsel through to closing.</p></li>
       </ol>
-      <div class="panel"><p class="eyebrow">Typical deliverables</p>
-        <ul><li>Financial models</li><li>Information memoranda</li><li>Restructuring proposals</li><li>Lender presentations</li><li>Term sheets</li></ul></div>
+      <p class="deliv"><span>Typical deliverables</span>Financial models · Information memoranda · Restructuring proposals · Lender presentations · Term sheets</p>
+        
     </div>
   </section>
 
-  <section class="band" id="restructuring" aria-labelledby="rs-title">
+  <section class="band" id="restructuring" hidden>
     <div class="wrap">
-      <div class="head"><h2 id="rs-title">Restructuring &amp; settlement</h2><p class="gold">A realistic plan, negotiated with every lender.</p></div>
-      <p class="intro">VPA engineers a sustainable capital structure, aligning debt maturities and repayments with cash flows, then negotiates a single agreement with every lender, whether a rescheduling, a restructuring or a settlement, on terms the company can sustain.</p>
+      
+      
       <ol class="steps" style="padding:0;list-style:none">
-        <li><div class="disc">01</div><h3>Assess the real problem</h3><p>Assess liquidity and debt capacity: what the business can service, and what it cannot.</p></li>
-        <li><div class="disc">02</div><h3>Map every lender</h3><p>Map every lender, facility, security package and intercreditor position.</p></li>
-        <li><div class="disc">03</div><h3>Secure a standstill where needed</h3><p>Agree a standstill so operations continue while terms are negotiated.</p></li>
-        <li><div class="disc">04</div><h3>Present the proposal</h3><p>Present a clear restructuring proposal to every lender.</p></li>
-        <li><div class="disc">05</div><h3>Negotiate the terms</h3><p>Negotiate terms with lenders: tenor, pricing, grace periods and security.</p></li>
-        <li><div class="disc">06</div><h3>Sign and satisfy the CPs</h3><p>Sign the agreement with every lender and satisfy the conditions precedent so the new terms take effect.</p></li>
+        
+        
+        
+        
+        
+        
       </ol>
-      <div class="callout" style="margin-top:48px"><b>Possible outcomes:</b> rescheduling, repricing or a full negotiated settlement.</div>
+      
     </div>
   </section>
 
@@ -494,7 +494,7 @@ footer .base { display: flex; flex-wrap: wrap; justify-content: space-between; g
           <svg viewBox="0 0 600 104" preserveAspectRatio="none"><polygon class="w" points="0,0 470,38 470,66 0,104"/><polygon class="a" points="470,30 540,30 540,8 600,52 540,96 540,74 470,74"/></svg>
           <span>29 banks</span>
         </div>
-        <div><p class="big">USD 860m</p><p class="meta">One agreement &nbsp;/&nbsp; Fertilizers &nbsp;/&nbsp; 2021–23</p></div>
+        <div><p class="big">USD 860m</p><div class="flag-stats"><div><b>29</b><span>creditor banks</span></div><div><b>1</b><span>syndicated agreement</span></div><div><b>10-year</b><span>tenor</span></div></div></div>
       </div>
       <div class="cao">
         <div><h3>The challenge</h3><p>A very large debt stack spread across 29 banks, each with its own facilities, security and credit position. Reaching one agreed solution required aligning all of them.</p></div>
@@ -629,6 +629,6 @@ footer .base { display: flex; flex-wrap: wrap; justify-content: space-between; g
     </div>
     <div class="base"><span class="folio">Venture Partners Advisory</span><span class="caption">© 2026 Venture Partners Advisory. All rights reserved.</span></div>
   </div>
-</footer>
+</footer><script>(function(){document.documentElement.classList.add('js');var sds=[].slice.call(document.querySelectorAll('.sd'));function op(id){var t=id&&document.getElementById(id);if(!t||!t.classList.contains('sd'))return;sds.forEach(function(a){if(a!==t)a.classList.remove('open');});t.classList.add('open');}sds.forEach(function(a){var h=a.querySelector('.sd-head');if(!h)return;var b=document.createElement('button');b.type='button';b.className='sd-toggle';b.textContent='Close details';(h.lastElementChild||h).appendChild(b);b.addEventListener('click',function(){a.classList.remove('open');var c=document.getElementById('services');if(c)c.scrollIntoView({behavior:'smooth'});});});document.querySelectorAll('a[href^="#svc-"]').forEach(function(l){l.addEventListener('click',function(){op(l.getAttribute('href').slice(1));});});op(location.hash.slice(1));})();</script>
 
 </body></html>
