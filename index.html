@@ -282,7 +282,7 @@ td.f { color: var(--gold-100); white-space: nowrap; }
 .contact h2 { font: 700 clamp(32px, 4.4vw, 43px)/1.15 var(--font-serif); max-width: 20ch; text-wrap: balance; }
 .contact .p { color: var(--stone); font-size: 19px; max-width: 54ch; margin-top: 18px; }
 .contact-card { margin-top: 40px; background: var(--surface); border-radius: var(--radius-md); box-shadow: inset 0 0 0 var(--stroke-hairline) var(--hairline); padding: 22px 28px; display: grid; gap: 10px; min-width: min(100%, 420px); text-align: left; }
-.contact-card .pending { color: var(--gold-200); font-size: 15px; }
+.contact-card .pending { color: var(--gold-200); font-size: 15px; } .enquiry { margin-top: 40px; width: min(100%, 620px); } .enquiry form { background: var(--surface); border-radius: var(--radius-md); box-shadow: inset 0 0 0 var(--stroke-hairline) var(--hairline); padding: 28px; display: grid; gap: 16px; text-align: left; } .enquiry .f-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; } @media (max-width: 600px) { .enquiry .f-row { grid-template-columns: 1fr; } } .enquiry label { display: grid; gap: 6px; font-size: 14px; font-weight: 700; color: var(--stone); } .enquiry input, .enquiry select, .enquiry textarea { font: 16px/1.4 var(--font-sans); color: var(--ivory); background: var(--ground); border: 1px solid var(--hairline); border-radius: var(--radius-sm); padding: 12px 14px; width: 100%; box-sizing: border-box; } .enquiry select option { background: var(--surface); color: var(--ivory); } .enquiry textarea { resize: vertical; min-height: 120px; } .enquiry input:focus, .enquiry select:focus, .enquiry textarea:focus { outline: 2px solid var(--gold-200); outline-offset: 1px; } .enquiry button { justify-self: start; border: 0; cursor: pointer; } .enquiry button[disabled] { opacity: .6; cursor: default; } .enquiry .hp { position: absolute; left: -9999px; } .enquiry .f-note { color: var(--stone); font-size: 15px; } .enquiry .f-note.ok { color: var(--gold-100); } .enquiry .f-note.err { color: #E8A49A; }
 
 /* footer */
 footer { background: var(--night); border-top: var(--stroke-hairline) solid var(--hairline); padding-block: 48px 40px; }
@@ -608,11 +608,11 @@ footer .base { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <div class="rule"></div>
       <h2 id="contact-title">Start with a confidential conversation</h2>
       <p class="p">Tell us about the funding, restructuring or turnaround you are weighing. Every enquiry is handled in confidence, and engagements begin under NDA.</p>
-      <div class="contact-card">
-        <p class="eyebrow">Contact</p>
-        <p>Email: <a href="mailto:ahmed.hisham@vpaeg.com">ahmed.hisham@vpaeg.com</a></p>
-        <p>Phone: <a href="tel:+201000066988">+20 100 006 6988</a></p>
-        <p>LinkedIn: <a href="https://www.linkedin.com/in/ahmed-hisham-17a5038/">Ahmed Hisham</a></p>
+      <div class="enquiry">
+        
+        
+        
+        <form id="enquiry-form" action="https://api.web3forms.com/submit" method="POST"><p class="eyebrow">Send a confidential enquiry</p><input type="hidden" name="access_key" value="d02551ef-23b5-4be1-8c8b-ddc1b5212329"><input type="hidden" name="subject" value="New enquiry from vpaeg.com"><input type="hidden" name="from_name" value="VPA website"><input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true"><div class="f-row"><label>Name<input type="text" name="name" required autocomplete="name"></label><label>Company<input type="text" name="company" autocomplete="organization"></label></div><label>Email<input type="email" name="email" required autocomplete="email"></label><label>How can we help?<select name="service" required><option value="">Select a service</option><option>Debt raising</option><option>Restructuring &amp; settlement</option><option>Sustainable finance</option><option>Equity raising</option><option>Startup &amp; scale-up advisory</option><option>Other</option></select></label><label>Message<textarea name="message" rows="5" required></textarea></label><button class="btn btn-gold" type="submit">Send enquiry</button><p class="f-note" role="status" aria-live="polite">Every enquiry is handled in confidence.</p></form><script>(function(){var f=document.getElementById('enquiry-form');if(!f)return;var n=f.querySelector('.f-note'),b=f.querySelector('button');f.addEventListener('submit',function(e){e.preventDefault();b.disabled=true;n.className='f-note';n.textContent='Sending…';fetch(f.action,{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)}).then(function(r){return r.json()}).then(function(d){if(!d.success)throw 0;f.reset();n.className='f-note ok';n.textContent='Thank you. Your enquiry has been received and we will be in touch shortly.';}).catch(function(){n.className='f-note err';n.textContent='Sorry, the message could not be sent. Please try again in a moment.';}).finally(function(){b.disabled=false;});});})();</script>
       </div>
     </div>
   </section>
