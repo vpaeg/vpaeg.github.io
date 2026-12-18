@@ -57,7 +57,7 @@ ul { padding: 0; list-style: none; }
 .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, var(--night) 0%, rgba(8,8,9,.85) 38%, rgba(8,8,9,0) 70%); pointer-events: none; }
 .hero .wrap { position: relative; z-index: 1; padding-block: 56px 88px; }
 .hero .logo { width: 132px; height: 132px; margin-bottom: 56px; }
-.hero h1 { font-family: var(--font-serif); font-weight: 700; font-size: clamp(40px, 6vw, 61px); line-height: 1.14; text-transform: uppercase; max-width: 12ch; text-wrap: balance; }
+.hero h1 { font-family: var(--font-serif); font-weight: 700; font-size: clamp(28px, 4vw, 54px); line-height: 1.14; text-transform: uppercase; white-space: nowrap; } @media (max-width: 760px) { .hero h1 { white-space: normal; font-size: clamp(32px, 9vw, 40px); text-wrap: balance; } }
 .hero .sub { font-size: clamp(19px, 2vw, 21px); color: var(--gold-100); margin-top: 32px; }
 .hero .lines { font-size: 15px; color: var(--stone); margin-top: 12px; }
 .hero .actions { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 44px; }
