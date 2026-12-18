@@ -156,7 +156,7 @@ section.band.alt { background: var(--night); }
 .steps li { position: relative; text-align: center; min-width: 0; }
 .disc { width: 61px; height: 61px; margin: 0 auto 24px; border-radius: var(--radius-full); background: var(--gold-100); color: var(--on-gold); display: grid; place-items: center; font: 700 26px/1 var(--font-serif); }
 .steps h3 { font: 700 21px/1.2 var(--font-serif); margin-bottom: 10px; }
-.steps p { color: var(--stone); font-size: 16px; }
+.steps p { color: var(--stone); font-size: 16px; } @media (min-width: 901px) { @supports (grid-template-rows: subgrid) { .steps li { display: grid; grid-row: span 3; grid-template-rows: subgrid; row-gap: 0; } } }
 @media (max-width: 900px) {
   .steps { grid-template-columns: 1fr; gap: 26px; }
   .steps::before { left: 30px; right: auto; top: 30px; bottom: 30px; width: 2px; height: auto; }
@@ -191,7 +191,7 @@ section.band.alt { background: var(--night); }
 .profile .bio + .bio { margin-top: 12px; }
 /* service detail */
 .svc-link { text-decoration: none; color: inherit; display: flex; flex-direction: column; transition: background .2s; }
-.svc-link:hover { background: var(--surface-raised); }
+.svc-link:hover { background: var(--surface-raised); } @supports (grid-template-rows: subgrid) { .svc-row .svc-link { display: grid; grid-row: span 4; grid-template-rows: subgrid; row-gap: 0; } }
 .svc-link p:not(.num) { color: var(--stone); font-size: 16px; flex: 1; }
 .svc-link .more { margin-top: 18px; font-size: 13px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--gold-100); }
 .svc-link .more::after { content: " \2193"; }
